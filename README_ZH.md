@@ -43,4 +43,4 @@ go test ./...
 
 ## 上游来源
 
-本项目是 [`thinkgos/tdengine-gorm`](https://github.com/thinkgos/tdengine-gorm) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的ORM集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
+本项目是 [`thinkgos/tdengine-gorm`](https://github.com/thinkgos/tdengine-gorm) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的 ORM 集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
