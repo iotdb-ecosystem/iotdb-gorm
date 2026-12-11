@@ -40,3 +40,7 @@ go test ./...
 ```
 
 The standalone package does not require a native client library. An optional remote smoke test runs when `IOTDB_TEST_DSN` is set.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`thinkgos/tdengine-gorm`](https://github.com/thinkgos/tdengine-gorm), a TDengine ORM provider integration. Upstream is licensed under MIT; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).

@@ -40,3 +40,7 @@ go test ./...
 ```
 
 独立适配器无需本地原生客户端库。设置 `IOTDB_TEST_DSN` 后可选执行远程烟测。
+
+## 上游来源
+
+本项目是 [`thinkgos/tdengine-gorm`](https://github.com/thinkgos/tdengine-gorm) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的ORM集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
